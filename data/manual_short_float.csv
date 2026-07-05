@@ -1,0 +1,4 @@
+ticker,shares_short,short_float_estimate,days_to_cover,interpretation,source_note
+TSLA,78.18M,2.60%,1.6,Medium short-interest risk compared with NVDA and AAPL; adds volatility but not an extreme short-squeeze setup,MarketBeat as of June 15 2026
+NVDA,299.67M,1.29%,1.8,Low short-float risk; some caution exists but bearish positioning is not extreme,MarketBeat as of June 15 2026
+AAPL,144.25M,0.98%,2.8,Low short-float risk; lowest bearish positioning of the three stocks,MarketBeat as of June 15 2026

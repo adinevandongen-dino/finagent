@@ -1,0 +1,11 @@
+ticker,etf,weight_or_role,interpretation,source_note
+AAPL,SPY,7.05%,Large S&P 500 exposure,State Street SPY holdings as of July 2 2026
+AAPL,QQQ,7.33%,Large Nasdaq-100/growth exposure,Schwab/Invesco QQQ holdings snapshot
+AAPL,XLK,11.67%,Large technology sector exposure,Yahoo Finance XLK holdings snapshot
+NVDA,SPY,7.34%,Largest/major S&P 500 exposure,State Street SPY holdings as of July 2 2026
+NVDA,QQQ,7.62%,Large Nasdaq-100/growth exposure,Schwab/Invesco QQQ holdings snapshot
+NVDA,XLK,13.07%,Large technology sector exposure,Yahoo Finance XLK holdings snapshot
+NVDA,SMH,18.41%,Strong semiconductor ETF exposure,VanEck SMH holdings as of July 1 2026
+TSLA,SPY,1.72%,S&P 500 exposure,State Street SPY holdings as of July 2 2026
+TSLA,QQQ,3.18%,Nasdaq-100/growth exposure,Schwab/Invesco QQQ holdings snapshot
+TSLA,XLY,High consumer discretionary exposure,Consumer discretionary / growth ETF exposure,Manual/source verification needed for exact XLY weight

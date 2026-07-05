@@ -1,0 +1,13 @@
+ticker,institution,position_comment,source_note
+TSLA,Vanguard Group,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+TSLA,BlackRock,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+TSLA,State Street,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+TSLA,Geode Capital,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+NVDA,Vanguard Group,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+NVDA,BlackRock,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+NVDA,State Street,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+NVDA,FMR,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+AAPL,Vanguard Group,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+AAPL,BlackRock,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+AAPL,State Street,Large institutional holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
+AAPL,Berkshire Hathaway,Well-known large holder,Manual fallback based on public institutional ownership pages; 13F data is delayed
